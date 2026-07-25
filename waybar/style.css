@@ -1,0 +1,86 @@
+* {
+    font-family: Iosevka;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #000000;
+    color: #ffffff;
+    border-top: 4px solid transparent;
+    min-height: 32px;
+}
+
+#workspaces button {
+    padding: 0 4px;
+    background-color: transparent;
+    color: #707880;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    background-color: #161616;
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+#workspaces button.urgent {
+    background-color: #A54242;
+    color: #ffffff;
+}
+
+#clock {
+    color: #ffffff;
+    padding: 0 4px;
+}
+
+#pulseaudio {
+    color: #ffffff;
+    padding: 0 4px;
+}
+
+#pulseaudio.muted {
+    color: #707880;
+}
+
+#network {
+    color: #F0C674;
+    padding: 0 4px;
+}
+
+#network.disconnected {
+    color: #707880;
+}
+
+#battery {
+    color: #ffffff;
+    padding: 0 4px;
+}
+
+#battery.warning {
+    color: #F0C674;
+}
+
+#battery.critical {
+    color: #A54242;
+}
+
+#battery.charging {
+    color: #8ABEB7;
+}
+
+#language {
+    color: #8ABEB7;
+    padding: 0 4px;
+}
+
+#taskbar button {
+	color: #ffffff;
+	padding: 0 4px;
+}
+
+#taskbar button:hover {
+    color: #111111;
+}
